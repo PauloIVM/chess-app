@@ -1,0 +1,1 @@
+TODO: Essas últimas modificações não estão tão boas, pq se perdeu o FEN. Deveria ter os dois... talvez pedir pra criar um outro box só pro FEN.
